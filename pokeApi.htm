@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Busca de Pokemon</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <div class="container">
+        <h1>Buscar Pokemon</h1>
+        <label for="poke">Digite o Numero do Pokemon</label>
+
+        <form id="poke">
+            <div>
+                <input type="text" id="pokeInput" placeholder="Ex: 000">
+            </div>
+            <div>
+                <input type="text" id="nome">
+            </div>
+            <div>
+                <input type="text" id="tipo">
+            </div>
+
+            <div id="resultado"></div>
+
+            <div id="botoes">
+                <button type="submit" id="btnpesquisar">pesquisar</button>
+                <button type="submit" id="btnlimpar">limpar</button>
+            </div>
+
+            <div></div>
+
+        </form>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
